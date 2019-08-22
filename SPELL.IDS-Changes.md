@@ -35,8 +35,8 @@ This is a summary of all the changes that Spell Revisions makes to SPELL.IDS.
 | *    | CLERIC_ICE_STORM                            | 4     | new                |
 | *    | CLERIC_REGENERATE_CRITICAL_WOUNDS           | 4     | new                |
 | 1501 | CLERIC_ANIMAL_SUMMONING_LEVEL_5             | 5     | alias              |
-| 1502 | CLERIC_CURE_CRITICAL_WOUNDS_DEPRECATED      | 5     | deprecated         |
-| 1510 | CLERIC_CAUSE_CRITICAL_WOUNDS_DEPRECATED     | 5     | deprecated         |
+| 1502 | CLERIC_CURE_CRITICAL_WOUNDS_DEPRECATED      | 5     | alias              |
+| 1510 | CLERIC_CAUSE_CRITICAL_WOUNDS_DEPRECATED     | 5     | alias              |
 | 1515 | CLERIC_REPULSION                            | 5     | alias              |
 | 1518 | CLERIC_POLYMORPH_OTHER                      | 5     | alias              |
 | *    | CLERIC_PROTECTION_FROM_ACID                 | 5     | new                |
@@ -46,7 +46,7 @@ This is a summary of all the changes that Spell Revisions makes to SPELL.IDS.
 | *    | CLERIC_MASS_REGENERATE                      | 5     | new                |
 | *    | CLERIC_ANIMAL_GROWTH                        | 5     | new                |
 | 1602 | CLERIC_ANIMAL_SUMMONING_LEVEL_6             | 6     | alias              |
-| 1604 | CLERIC_CONJURE_ANIMALS_DEPRECATED           | 6     | deprecated         |
+| 1604 | CLERIC_CONJURE_ANIMALS_DEPRECATED           | 6     | alias              |
 | *    | CLERIC_REGENERATION_DRUID_VERSION           | 6     | new                |
 | *    | CLERIC_BANISHMENT                           | 6     | new                |
 | *    | CLERIC_CONJURE_AIR_ELEMENTAL                | 6     | new                |
@@ -64,7 +64,7 @@ This is a summary of all the changes that Spell Revisions makes to SPELL.IDS.
 | *    | WIZARD_EXPEDITIOUS_RETREAT                  | 1     | new                |
 | *    | WIZARD_DIMENSION_JUMP                       | 1     | new                |
 | *    | WIZARD_KNOW_ALIGNMENT                       | 1     | moved from level 2 |
-| 2202 | WIZARD_DETECT_EVIL_DEPRECATED               | 2     | deprecated         |
+| 2202 | WIZARD_DETECT_EVIL_DEPRECATED               | 2     | alias              |
 | 2207 | WIZARD_BATTERING_RAM                        | 2     | alias              |
 | 2208 | WIZARD_KNOW_OPPONENT                        | 2     | alias              |
 | 2223 | WIZARD_SOUND_BURST                          | 2     | alias              |
@@ -72,7 +72,7 @@ This is a summary of all the changes that Spell Revisions makes to SPELL.IDS.
 | *    | WIZARD_MONSTER_SUMMONING_LEVEL_2            | 2     | new                |
 | 2309 | WIZARD_MONSTER_SUMMONING_LEVEL_3            | 3     | alias              |
 | *    | WIZARD_ICELANCE                             | 3     | new                |
-| 2402 | WIZARD_DIMENSION_DOOR_DEPRECATED            | 4     | deprecated         |
+| 2402 | WIZARD_DIMENSION_DOOR_DEPRECATED            | 4     | alias              |
 | 2407 | WIZARD_MONSTER_SUMMONING_2_DEPRECATED       | 4     | deprecated         |
 | 2410 | WIZARD_BREAK_ENCHANTMENT                    | 4     | alias              |
 | 2423 | WIZARD_MONSTER_SUMMONING_2                  | 4     | alias              |
@@ -106,7 +106,7 @@ This is a summary of all the changes that Spell Revisions makes to SPELL.IDS.
 |------------|------------------------------------------------------------------------------------------------------|
 | new        | This IDS entry has been added for a new spell.                                                       |
 | alias      | This IDS entry has been added because existing IDS entries don't accurately describe the SR version. |
-| deprecated | This IDS entry has been changed to indicate it's no longer available to players.                     |
+| deprecated | This IDS entry has been changed because the old identifier now points to a different spell.          |
 | moved      | This IDS entry previously referred to a spell at a different spell level.                            |
 
 Entries with an ID of * are assigned their filename at install-time via ADD_SPELL.
