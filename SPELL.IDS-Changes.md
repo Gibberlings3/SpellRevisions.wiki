@@ -11,8 +11,8 @@ This is a summary of all the changes that Spell Revisions makes to SPELL.IDS.
 | *    | CLERIC_ANIMAL_SUMMONING_LEVEL_1             | 1     | new                |
 | *    | CLERIC_OBSCURING_MIST                       | 1     | new                |
 | 1207 | CLERIC_GOOD_BERRIES_DEPRECATED              | 2     | deprecated         |
-| 2209 | CLERIC_KNOW_OPPONENT                        | 2     | alias              |
-| 2210 | CLERIC_RESIST_ELEMENTS                      | 2     | alias              |
+| 1209 | CLERIC_KNOW_OPPONENT                        | 2     | alias              |
+| 1210 | CLERIC_RESIST_ELEMENTS                      | 2     | alias              |
 | *    | CLERIC_CURE_MODERATE_WOUNDS                 | 2     | new                |
 | *    | CLERIC_FIRE_TRAP                            | 2     | new                |
 | *    | CLERIC_REGENERATE_MODERATE_WOUNDS           | 2     | new                |
