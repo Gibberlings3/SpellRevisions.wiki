@@ -92,7 +92,7 @@ This is a summary of all the changes that Spell Revisions makes to SPELL.IDS.
 | *    | WIZARD_MONSTER_SUMMONING_LEVEL_6            | 6     | new                |
 | 2701 | WIZARD_GREATER_SPELL_DEFLECTION             | 7     | alias              |
 | 2707 | WIZARD_SUMMON_DEATH_KNIGHT                  | 7     | alias              |
-| 2711 | WIZARD_CHAOS                                | 7     | moved from level 7 |
+| 2711 | WIZARD_CHAOS                                | 7     | moved from level 5 |
 | *    | WIZARD_MONSTER_SUMMONING_5                  | 7     | new                |
 | *    | WIZARD_MONSTER_SUMMONING_LEVEL_7            | 7     | alias              |
 | 2801 | WIZARD_GHOSTFORM                            | 8     | alias              |
