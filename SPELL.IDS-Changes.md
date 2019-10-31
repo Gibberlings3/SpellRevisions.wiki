@@ -38,7 +38,7 @@ This is a summary of all the changes that Spell Revisions makes to SPELL.IDS.
 | 1502 | CLERIC_CURE_CRITICAL_WOUNDS_DEPRECATED      | 5     | alias              |
 | 1510 | CLERIC_CAUSE_CRITICAL_WOUNDS_DEPRECATED     | 5     | alias              |
 | 1515 | CLERIC_REPULSION                            | 5     | alias              |
-| 1518 | CLERIC_POLYMORPH_OTHER                      | 5     | alias              |
+| *    | CLERIC_POLYMORPH_OTHER                      | 5     | new                |
 | *    | CLERIC_PROTECTION_FROM_ACID                 | 5     | new                |
 | *    | CLERIC_PROTECTION_FROM_COLD                 | 5     | new                |
 | *    | CLERIC_PROTECTION_FROM_LIGHTNING            | 5     | moved from level 4 |
