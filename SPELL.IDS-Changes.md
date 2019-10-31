@@ -97,6 +97,7 @@ This is a summary of all the changes that Spell Revisions makes to SPELL.IDS.
 | *    | WIZARD_MONSTER_SUMMONING_LEVEL_7            | 7     | alias              |
 | 2801 | WIZARD_GHOSTFORM                            | 8     | alias              |
 | 2802 | WIZARD_MIND_BLANK                           | 8     | alias              |
+| 2808 | WIZARD_MOMENT_OF_PRESCIENCE                 | 8     | alias              |
 | 2811 | WIZARD_SYMBOL_WEAKNESS                      | 8     | alias              |
 | 2818 | WIZARD_BIGBYS_ICY_GRASP                     | 8     | alias              |
 | *    | WIZARD_MONSTER_SUMMONING_6                  | 8     | new                |
